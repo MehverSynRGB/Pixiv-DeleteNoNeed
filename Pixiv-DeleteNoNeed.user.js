@@ -3,7 +3,7 @@
 // @name:zh-CN          Pixiv-删除无用元素
 // @name:ja             Pixiv-不要な要素を削除
 // @namespace           https://github.com/TitanRGB
-// @version             1.2
+// @version             1.3
 // @description         Hide no need iframe elements which looks like empty space with no meaning.
 // @description:zh-CN   隐藏无用的、看起来意义不明的 iframe 元素造成的空白。
 // @description:ja      無駄で意味不明に見えるiframe要素による空白を隠す。
