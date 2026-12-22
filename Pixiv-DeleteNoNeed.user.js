@@ -13,8 +13,8 @@
 // @match               http*://pixiv.net/*
 // @match               http*://www.pixiv.net
 // @match               http*://www.pixiv.net/*
-// @license             MPL-2.0
-// @license^            Mozilla Public License 2.0
+// @license             BSD-3-Clause AND LicenseRef-MITNC-1.0
+// @license^            BSD 3-Clause License AND MIT + NO CLAUDE License (MITNC-1.0)
 // @grant               unsafeWindow
 // @homepageURL         https://github.com/MehverSynRGB/Pixiv-DeleteNoNeed
 // @contributionURL     https://github.com/MehverSynRGB/Pixiv-DeleteNoNeed
